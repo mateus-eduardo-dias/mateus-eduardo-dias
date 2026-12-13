@@ -22,7 +22,7 @@ const mateus = {
     tools: ["Git", "Docker", "Linux"],
     os: ["Cachyos"],
   },
-  currentFocus: "Building Integrathor, a tool that integrates AI models with other services.",
+  currentFocus: "Building an ecommerce app",
 };
 ```
 
